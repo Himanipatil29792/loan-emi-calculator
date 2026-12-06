@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import React, { useMemo, useState } from "react";
 
 const currency = new Intl.NumberFormat("en-IN", {
   style: "currency",
